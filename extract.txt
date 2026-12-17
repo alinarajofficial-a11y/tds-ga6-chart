@@ -1,0 +1,10 @@
+# Extraction Instructions (GA6 Q2 - The chart without a CSV)
+
+1. Open the authenticated GA6 Q2 page in a browser and click "Open your chart".
+2. Read the exact Assignment ID shown on the chart.
+3. For each of the 12 date codes (D01 through D12), read the exact whole-dollar integer revenue value.
+4. Save `report.json` with keys `assignment` (string) and `values` (object mapping each date code to an integer).
+5. Commit `report.json`, `README.md`, and `extract.txt` together in a single commit to a public GitHub repository.
+6. Ensure no sign-in links, tokens, cookies, or student emails are included in any committed file.
+7. Submit the GitHub permalink using the full 40-character commit SHA:
+   https://github.com/<owner>/<repo>/blob/<FULL_COMMIT_SHA>/report.json
